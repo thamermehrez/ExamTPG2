@@ -1,3 +1,8 @@
+<<<<<<< HEAD
 1-collecte, nettoyage et preparation des données pour l'entrainement des modeles.
 2- conception et implementation de modele de machine learning ou deep learning
 3-evaluation des performences des modeles a l'aide de metrique appropriées
+=======
+4 Optimisation des hyperparamètres et amélioration des performances du modèle.
+5- Déploiement du modèle et intégration dans une application ou une API.
+>>>>>>> journalgc2
