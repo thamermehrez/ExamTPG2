@@ -1,1 +1,2 @@
 4- Optimisation des hyperparamètres et amélioration des performances du modèle.
+5- Déploiement du modèle et intégration dans une application ou une API.
